@@ -1,0 +1,7 @@
+[INFO][2026-07-14 23:55:19][conftest] ==================================================
+[INFO][2026-07-14 23:55:19][conftest] Запуск браузера
+[INFO][2026-07-14 23:55:19][WDM] ====== WebDriver manager ======
+[INFO][2026-07-14 23:55:20][WDM] Driver [C:\Users\dimon\.wdm\drivers\chromedriver\win64\150.0.7871.115\chromedriver-win64/chromedriver.exe] found in cache by browser version
+[INFO][2026-07-14 23:55:21][conftest] Браузер запущен успешно
+[INFO][2026-07-14 23:55:21][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:55:24][test_main_flow] Слайдер отображается

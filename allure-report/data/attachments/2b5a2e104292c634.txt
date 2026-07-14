@@ -1,0 +1,7 @@
+[INFO][2026-07-14 23:57:13][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:57:17][BasePage] Клик: css selector=a[href*='cart']
+[INFO][2026-07-14 23:57:20][test_promo_flow] Сумма до промокода: 783,00₽
+[INFO][2026-07-14 23:57:20][BasePage] Ввод 'DC120' в id=coupon_code
+[INFO][2026-07-14 23:57:20][BasePage] Клик: name=apply_coupon
+[INFO][2026-07-14 23:57:23][test_promo_flow] Сумма после попытки: 783,00₽
+[INFO][2026-07-14 23:57:23][test_promo_flow] ✅ Невалидный промокод DC120 не применился

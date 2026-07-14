@@ -1,0 +1,2 @@
+[INFO][2026-07-14 23:56:15][BasePage] Открытие URL: https://pizzeria.skillbox.cc/product-category/menu/deserts/
+[INFO][2026-07-14 23:56:18][test_main_flow] Найдено десертов до 135 руб: 2

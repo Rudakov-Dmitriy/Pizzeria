@@ -1,0 +1,35 @@
+[INFO][2026-07-14 23:57:52][BasePage] Открытие URL: https://pizzeria.skillbox.cc/register/
+[INFO][2026-07-14 23:57:55][BasePage] Ввод 'promo410' в id=reg_username
+[INFO][2026-07-14 23:57:55][BasePage] Ввод 'promo410@test.com' в id=reg_email
+[INFO][2026-07-14 23:57:55][BasePage] Ввод 'TestPass123!' в id=reg_password
+[INFO][2026-07-14 23:57:55][BasePage] Клик: name=register
+[INFO][2026-07-14 23:57:59][test_promo_flow] Зарегистрирован пользователь: promo410
+[INFO][2026-07-14 23:57:59][BasePage] Открытие URL: https://pizzeria.skillbox.cc/cart/
+[INFO][2026-07-14 23:58:15][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:58:20][BasePage] Клик: css selector=a[href*='cart']
+[INFO][2026-07-14 23:58:22][test_promo_flow] Сумма до промокода (заказ 1): 435,00₽
+[INFO][2026-07-14 23:58:22][BasePage] Ввод 'GIVEMEHALYAVA' в id=coupon_code
+[INFO][2026-07-14 23:58:22][BasePage] Клик: name=apply_coupon
+[INFO][2026-07-14 23:58:25][test_promo_flow] Сумма после промокода (заказ 1): 391,50₽
+[INFO][2026-07-14 23:58:25][test_promo_flow] ✅ Первый заказ: промокод применён
+[INFO][2026-07-14 23:58:25][BasePage] Клик: css selector=a.checkout-button
+[INFO][2026-07-14 23:58:29][BasePage] Ввод 'promo410' в css selector=input[name='billing_first_name'], input#billing_first_name
+[INFO][2026-07-14 23:58:29][BasePage] Ввод 'Тест' в css selector=input[name='billing_last_name'], input#billing_last_name
+[INFO][2026-07-14 23:58:29][BasePage] Ввод 'ул. Тестовая, 1' в css selector=input[name='billing_address_1'], input#billing_address_1
+[INFO][2026-07-14 23:58:29][BasePage] Ввод 'Москва' в css selector=input[name='billing_city'], input#billing_city
+[INFO][2026-07-14 23:58:29][BasePage] Ввод 'Москва' в css selector=input[name='billing_state'], input#billing_state
+[INFO][2026-07-14 23:58:29][BasePage] Ввод '123456' в css selector=input[name='billing_postcode'], input#billing_postcode
+[INFO][2026-07-14 23:58:30][BasePage] Ввод '89991234567' в css selector=input[name='billing_phone'], input#billing_phone
+[INFO][2026-07-14 23:58:30][BasePage] Ввод 'promo410@test.com' в css selector=input[name='billing_email'], input#billing_email
+[INFO][2026-07-14 23:58:30][BasePage] Клик: xpath=//*[contains(text(), 'Оплата при доставке') or contains(text(), 'Наложенный платёж')]
+[INFO][2026-07-14 23:58:32][BasePage] Клик: id=place_order
+[INFO][2026-07-14 23:58:35][test_promo_flow] Первый заказ оформлен
+[INFO][2026-07-14 23:58:35][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:58:40][BasePage] Клик: css selector=a[href*='cart']
+[INFO][2026-07-14 23:58:42][test_promo_flow] Сумма до промокода (заказ 2): 823,50₽
+[INFO][2026-07-14 23:58:42][BasePage] Ввод 'GIVEMEHALYAVA' в id=coupon_code
+[INFO][2026-07-14 23:58:43][BasePage] Клик: name=apply_coupon
+[INFO][2026-07-14 23:58:46][test_promo_flow] Сумма после попытки (заказ 2): 823,50₽
+[INFO][2026-07-14 23:58:46][test_promo_flow] ✅ Второй заказ: промокод не применился повторно
+[INFO][2026-07-14 23:58:46][conftest] Закрытие браузера
+[INFO][2026-07-14 23:58:48][conftest] ==================================================

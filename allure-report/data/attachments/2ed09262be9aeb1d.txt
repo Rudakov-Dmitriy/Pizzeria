@@ -1,0 +1,4 @@
+[INFO][2026-07-14 23:55:59][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:56:03][BasePage] Клик: css selector=a[href*='cart']
+[INFO][2026-07-14 23:56:06][BasePage] Клик: name=update_cart
+[INFO][2026-07-14 23:56:06][test_main_flow] Количество обновлено

@@ -1,0 +1,8 @@
+[INFO][2026-07-14 23:57:23][BasePage] Открытие URL: https://pizzeria.skillbox.cc/cart/
+[INFO][2026-07-14 23:57:40][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:57:44][BasePage] Клик: css selector=a[href*='cart']
+[INFO][2026-07-14 23:57:47][test_promo_flow] Сумма до промокода: 391,50₽
+[INFO][2026-07-14 23:57:47][BasePage] Ввод 'GIVEMEHALYAVA' в id=coupon_code
+[INFO][2026-07-14 23:57:47][BasePage] Клик: name=apply_coupon
+[INFO][2026-07-14 23:57:50][test_promo_flow] Сумма после попытки: 391,50₽
+[INFO][2026-07-14 23:57:50][test_promo_flow] ✅ Промокод не применился при недоступности сервера

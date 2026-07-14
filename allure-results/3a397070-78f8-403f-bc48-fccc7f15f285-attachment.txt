@@ -1,0 +1,13 @@
+[INFO][2026-07-14 23:56:44][conftest] ==================================================
+[INFO][2026-07-14 23:56:44][conftest] Запуск браузера
+[INFO][2026-07-14 23:56:44][WDM] ====== WebDriver manager ======
+[INFO][2026-07-14 23:56:44][WDM] Driver [C:\Users\dimon\.wdm\drivers\chromedriver\win64\150.0.7871.115\chromedriver-win64/chromedriver.exe] found in cache by browser version
+[INFO][2026-07-14 23:56:46][conftest] Браузер запущен успешно
+[INFO][2026-07-14 23:56:46][BasePage] Открытие URL: https://pizzeria.skillbox.cc/cart/
+[INFO][2026-07-14 23:57:02][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:57:07][BasePage] Клик: css selector=a[href*='cart']
+[INFO][2026-07-14 23:57:10][test_promo_flow] Сумма до промокода: 435,00₽
+[INFO][2026-07-14 23:57:10][BasePage] Ввод 'GIVEMEHALYAVA' в id=coupon_code
+[INFO][2026-07-14 23:57:10][BasePage] Клик: name=apply_coupon
+[INFO][2026-07-14 23:57:13][test_promo_flow] Сумма после промокода: 391,50₽
+[INFO][2026-07-14 23:57:13][test_promo_flow] ✅ Промокод GIVEMEHALYAVA применён успешно

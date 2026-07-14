@@ -1,0 +1,16 @@
+[INFO][2026-07-14 23:56:24][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:56:29][BasePage] Клик: css selector=a[href*='cart']
+[INFO][2026-07-14 23:56:31][BasePage] Клик: css selector=a.checkout-button
+[INFO][2026-07-14 23:56:35][BasePage] Ввод 'Андрей' в css selector=input[name='billing_first_name'], input#billing_first_name
+[INFO][2026-07-14 23:56:35][BasePage] Ввод 'Тестов' в css selector=input[name='billing_last_name'], input#billing_last_name
+[INFO][2026-07-14 23:56:35][BasePage] Ввод 'ул. Тестовая, 1' в css selector=input[name='billing_address_1'], input#billing_address_1
+[INFO][2026-07-14 23:56:35][BasePage] Ввод 'Москва' в css selector=input[name='billing_city'], input#billing_city
+[INFO][2026-07-14 23:56:35][BasePage] Ввод 'Москва' в css selector=input[name='billing_state'], input#billing_state
+[INFO][2026-07-14 23:56:36][BasePage] Ввод '123456' в css selector=input[name='billing_postcode'], input#billing_postcode
+[INFO][2026-07-14 23:56:36][BasePage] Ввод '89991234567' в css selector=input[name='billing_phone'], input#billing_phone
+[INFO][2026-07-14 23:56:36][BasePage] Ввод 'andrey@test.com' в css selector=input[name='billing_email'], input#billing_email
+[INFO][2026-07-14 23:56:36][BasePage] Клик: xpath=//*[contains(text(), 'Оплата при доставке') or contains(text(), 'Наложенный платёж')]
+[INFO][2026-07-14 23:56:38][BasePage] Клик: id=place_order
+[INFO][2026-07-14 23:56:42][test_main_flow] Заказ оформлен
+[INFO][2026-07-14 23:56:42][conftest] Закрытие браузера
+[INFO][2026-07-14 23:56:44][conftest] ==================================================

@@ -1,0 +1,2 @@
+[INFO][2026-07-14 23:55:36][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:55:41][test_main_flow] Пицца добавлена в корзину

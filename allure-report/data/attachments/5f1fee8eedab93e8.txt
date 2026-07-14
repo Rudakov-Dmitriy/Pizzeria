@@ -1,0 +1,4 @@
+[INFO][2026-07-14 23:55:29][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:55:32][BasePage] Клик: css selector=a.slick-next
+[INFO][2026-07-14 23:55:35][BasePage] Клик: css selector=a.slick-prev
+[INFO][2026-07-14 23:55:36][test_main_flow] Слайдер переключён влево

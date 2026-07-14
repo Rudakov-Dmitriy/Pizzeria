@@ -1,0 +1,10 @@
+[INFO][2026-07-14 23:54:55][conftest] ==================================================
+[INFO][2026-07-14 23:54:55][conftest] Запуск браузера
+[INFO][2026-07-14 23:54:55][WDM] ====== WebDriver manager ======
+[INFO][2026-07-14 23:54:55][WDM] Driver [C:\Users\dimon\.wdm\drivers\chromedriver\win64\150.0.7871.115\chromedriver-win64/chromedriver.exe] found in cache by browser version
+[INFO][2026-07-14 23:54:57][conftest] Браузер запущен успешно
+[INFO][2026-07-14 23:54:57][BasePage] Открытие URL: https://pizzeria.skillbox.cc/bonus/
+[INFO][2026-07-14 23:55:00][BasePage] Ввод 'Андрей' в id=bonus_username
+[INFO][2026-07-14 23:55:00][BasePage] Ввод '89991234567' в id=bonus_phone
+[INFO][2026-07-14 23:55:00][BasePage] Клик: name=bonus
+[INFO][2026-07-14 23:55:03][test_bonus_flow] ✅ Бонусная программа активирована успешно

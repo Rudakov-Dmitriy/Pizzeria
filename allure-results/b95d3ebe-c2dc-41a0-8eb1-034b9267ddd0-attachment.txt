@@ -1,0 +1,5 @@
+[INFO][2026-07-14 23:55:46][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:55:51][BasePage] Клик: xpath=//*[contains(text(), 'Сырный')]
+[INFO][2026-07-14 23:55:51][test_main_flow] Выбран сырный борт
+[INFO][2026-07-14 23:55:51][BasePage] Клик: css selector=button.single_add_to_cart_button
+[INFO][2026-07-14 23:55:51][test_main_flow] Пицца с опциями добавлена в корзину

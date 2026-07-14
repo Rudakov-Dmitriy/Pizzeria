@@ -1,0 +1,3 @@
+[INFO][2026-07-14 23:56:06][BasePage] Открытие URL: https://pizzeria.skillbox.cc
+[INFO][2026-07-14 23:56:11][BasePage] Клик: css selector=a[href*='cart']
+[INFO][2026-07-14 23:56:15][test_main_flow] Товар удалён из корзины

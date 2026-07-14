@@ -1,0 +1,5 @@
+[INFO][2026-07-14 23:55:08][BasePage] Открытие URL: https://pizzeria.skillbox.cc/bonus/
+[INFO][2026-07-14 23:55:10][BasePage] Ввод 'Андрей' в id=bonus_username
+[INFO][2026-07-14 23:55:10][BasePage] Ввод '' в id=bonus_phone
+[INFO][2026-07-14 23:55:10][BasePage] Клик: name=bonus
+[INFO][2026-07-14 23:55:12][test_bonus_flow] ✅ Пустой телефон: валидация работает

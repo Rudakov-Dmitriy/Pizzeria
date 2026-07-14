@@ -1,0 +1,6 @@
+[INFO][2026-07-14 23:56:18][BasePage] Открытие URL: https://pizzeria.skillbox.cc/register/
+[INFO][2026-07-14 23:56:20][BasePage] Ввод 'andrey407' в id=reg_username
+[INFO][2026-07-14 23:56:20][BasePage] Ввод 'andrey407@test.com' в id=reg_email
+[INFO][2026-07-14 23:56:20][BasePage] Ввод 'TestPass123!' в id=reg_password
+[INFO][2026-07-14 23:56:21][BasePage] Клик: name=register
+[INFO][2026-07-14 23:56:24][test_main_flow] Пользователь зарегистрирован
