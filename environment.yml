@@ -1,0 +1,15 @@
+name: pizzeria
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+    - selenium
+    - pytest
+    - webdriver-manager
+    - allure-pytest
+    - python-dotenv
+    - flake8
+    - pytest-cov

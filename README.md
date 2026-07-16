@@ -3,6 +3,7 @@
 Автоматизация тестирования сайта пиццерии на Python с Selenium, pytest и Allure.
 
 ## Структура проекта
+```
 Pizzeria/
 ├── tests/
 │ ├── test_main_flow.py # Основной флоу (12 тестов)
@@ -18,6 +19,7 @@ Pizzeria/
 ├── .env
 ├── pytest.ini
 └── environment.yml
+```
 
 ## Установка
 
